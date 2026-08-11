@@ -65,7 +65,7 @@ ChatGPT Plus 是 OpenAI 推出的付费订阅服务，可以获得更高的使�
 
 官网：
 
-👉 (https://pay.ldxp.cn/shop/BVZ4C10M)]
+👉 (https://pay.ldxp.cn/shop/BVZ4C10M)
 
 特点：
 
